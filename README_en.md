@@ -1,84 +1,46 @@
-# LaserCut KonturFix v3.1.0
+# LaserCut KonturFix V3.8.0
 
-**LaserCut KonturFix** is a multilingual Windows desktop application for preparing bitmap images and AI-generated artwork for laser cutters. It creates clean, smoothed and validated SVG or DXF contours, connects loose islands with bridges when required, and supports engraving images with a separate cuttable outer contour.
+**From artwork to cutting contours, integrated nesting and NC.** A Windows application for preparing laser-cutting and engraving designs.
 
-## Download
+**[Download V3.8.0 for Windows](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v3.8.0/LaserCut_KonturFix_v3_8_0_multilingual_Setup.exe)** · **[Watch the new video](https://youtu.be/frJAzvalcjk)** · [Release notes](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v3.8.0)
 
-[Download LaserCut_KonturFix_v3_1_0_multilingual_Setup.exe](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v3.1.0/LaserCut_KonturFix_v3_1_0_multilingual_Setup.exe)
+[![LaserCut KonturFix V3.8.0 – integrated nesting](assets/v3.8.0/promo.png)](https://youtu.be/frJAzvalcjk)
 
-[Release notes and details for v3.1.0](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v3.1.0)
+## New: arrange your parts, then create NC
 
-The installer includes a 30-day trial, desktop shortcut, complete offline help and an uninstaller.
+Bring multiple DXF designs onto one rectangular sheet. Set quantities, spacing and rotation rules. Larger designs are placed first; smaller parts fill the remaining space. Move and rotate copies, check the arrangement and export DXF or send the complete sheet directly to NC generation.
 
-## New in v3.1.0
+The transfer preserves the original sheet size, without adding another stock allowance. Outer contours are red; holes are green.
 
-- Seven main groups: From image through mask and bridges to export; NC remains a placeholder.
-- Tolerance-limited Bezier paths: Protected mode up to 0.1 mm; optional stronger smoothing with a targeted second pass.
-- Measurement and original comparison: Maximum contour deviation, node statistics and a cyan preview reference.
-- Optional original contour in DXF: Separate reference layer; explicitly exclude it from laser output.
-- Illustrated quick start: The handball example and updated help in five languages.
-- Familiar tools remain: Motif generators, manual bridges, projects, undo and offline licensing.
+## The complete workflow
 
-## Main features
+1. Load artwork or prepare a prompt for a cutting or engraving motif.
+2. Create the mask, choose dimensions and connect islands with bridges.
+3. Smooth paths with Bézier curves and an adjustable contour tolerance.
+4. Check the result and export SVG or DXF.
+5. Nest designs on a sheet with part and edge clearance checks.
+6. Select the work origin and postprocessor options, preview the sequence and save NC output.
 
-- Load PNG, JPG, BMP and TIFF files
-- Create cutting motifs from black-and-white masks
-- **Engraving + outer cut** with embedded raster artwork and a separate cut contour
-- Intelligent hierarchy for outer contours, holes and nested shapes
-- Three contour modes: outer only, outer plus holes, or all contours
-- Automatic collision-checked bridges with optional automatic width calculation
-- Place bridges manually and remove individual bridges directly in the preview
-- Automatic per-contour smoothing with configurable limits
-- Three export-quality levels: fast, high up to 3000 pixels, or original resolution
-- Automatic export validation with clear warnings and repair suggestions
-- PNG, SVG and DXF export
-- Undo/redo with up to 20 editing states
-- Save and reopen complete `.lkfproj` project files
-- Interface and offline help in German, English, French, Italian and Spanish
-- Ed25519-signed offline licensing
+The current NC postprocessor targets **DMG LASERTEC / Siemens**. DXF rotation, five work origins, lead-in/lead-out settings, short rapid moves and a compensated-centerline preview are included.
 
-## Typical workflow
+## Five languages
 
-1. Load an image or use one of the local prompt generators to create a suitable ImageGen prompt.
-2. Select **Cut motif** or **Engraving + outer cut**.
-3. Adjust threshold, inversion, smoothing and small-part cleanup.
-4. Generate the mask and contours.
-5. Connect islands automatically and correct bridges manually if necessary.
-6. Set the final width and export quality.
-7. Check the preview and export validation.
-8. Export PNG, SVG or DXF.
+English, German, French, Spanish and Italian are available in the installer, application interface and offline help. The application opens at the main menu in the language selected during installation, even if a different language was previously saved. Later changes in Help & Settings are retained until the next installation.
 
-## Contour colors
+[Deutsch](README_de.md) · [English](README_en.md) · [Product website](https://stoni66.github.io/LaserCut_KonturFix/)
 
-- Green: inner cut contours, cut first
-- Red: outer cut contour, cut last
-- Blue: engraving or engraving preview
-- Gray: ignored helper contours
-- Yellow: placed bridges in the preview
+## Free one-year license
 
-These colors assist verification. Laser power, speed, focus and the final processing order must still be configured in the target laser software.
+Anyone can request a free one-year license to try every feature without restrictions and receive the latest version.
 
-## Privacy and internet access
+**[Request a license: oswald@steinernet.at](mailto:oswald@steinernet.at)**
 
-Image processing, contour generation, project handling and license validation operate locally. Images and license data are not automatically transmitted to ChatGPT or any other online service. An internet connection and, where required, a ChatGPT login are only needed when an optional ChatGPT link is opened.
+## Installation and current limits
 
-## Licensing
+Windows 10/11, 64-bit. Python is bundled. Download the `.exe` release asset; GitHub's automatic “Source code” archives are not installers. Checksums and installation notes are supplied with the release. The installer is unsigned.
 
-The application can be evaluated for 30 days. A license is required for continued use. Activation works entirely offline and is tied to the installation ID. The customer application contains only the public Ed25519 verification key; private key material is not included in the installer.
+Nesting and NC sessions are not saved in `.lkfproj` files in this version; save DXF and NC output separately. The geometric XY preview is not a complete machine simulation. Check machine-specific parameters and the generated NC program before production.
 
-## Compatibility and system requirements
+This repository contains public product information and help. It does not distribute the application's source code or private license tools.
 
-- Windows 10 or Windows 11
-- 64-bit system
-- Typical target applications: Trotec Ruby, LightBurn, RDWorks, Epilog, xTool and other software supporting SVG or DXF import
-- Internet access only for the optional ChatGPT functions
-
-Laser systems may interpret colors, line widths and geometry differently. Always inspect every exported file in the target software and perform an initial test using safe machine settings.
-
-## Author
-
-Developed by Oswald Steiner.
-
-## Current help
-
-[Help & quick start](https://stoni66.github.io/LaserCut_KonturFix/help/en/index.html#worked-example)
+Developed by **Oswald Steiner**.

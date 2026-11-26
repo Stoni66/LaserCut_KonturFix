@@ -1,84 +1,37 @@
-# LaserCut KonturFix v3.1.0
+# LaserCut KonturFix V3.8.0
 
-**LaserCut KonturFix** ist eine mehrsprachige Windows-Desktopsoftware zur Vorbereitung von Bildern und KI-Motiven für Lasercutter. Sie erzeugt saubere, geglättete und geprüfte SVG- oder DXF-Konturen, verbindet bei Bedarf lose Inseln mit Brücken und unterstützt Gravurbilder mit einer getrennten schneidbaren Außenkontur.
+**Vom Bild über Schnittkonturen und Nesting bis zur NC-Ausgabe.**
 
-## Download
+**[Windows-Installer herunterladen](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v3.8.0/LaserCut_KonturFix_v3_8_0_multilingual_Setup.exe)** · **[Neues Video ansehen](https://youtu.be/frJAzvalcjk)** · [Versionshinweise](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v3.8.0)
 
-[LaserCut_KonturFix_v3_1_0_multilingual_Setup.exe herunterladen](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v3.1.0/LaserCut_KonturFix_v3_1_0_multilingual_Setup.exe)
+[![LaserCut KonturFix V3.8.0 – integriertes Nesting](assets/v3.8.0/promo.png)](https://youtu.be/frJAzvalcjk)
 
-[Release-Beschreibung und Details zu v3.1.0](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v3.1.0)
+## Neu: Teile auf der Materialplatte anordnen
 
-Der Installer enthält eine 30-tägige Testphase, eine Desktop-Verknüpfung, die vollständige Offline-Hilfe und ein Deinstallationsprogramm.
+Mehrere DXF-Motive oder das vorbereitete Schnittmotiv übernehmen, Stückzahlen und Drehregeln festlegen und mit definierten Teile- und Randabständen anordnen. Die größten Motive werden zuerst platziert; kleinere füllen verbleibende Bereiche. Einzelne Kopien lassen sich verschieben und drehen. Überschneidungen, Abstände und Plattenränder werden geprüft.
 
-## Neu in v3.1.0
+Die geprüfte Anordnung kann als DXF gespeichert oder mit der vollständigen Materialplatte an die NC-Erzeugung übergeben werden. Dabei wird kein zusätzliches Aufmaß addiert. Außenkonturen bleiben rot, Löcher grün.
 
-- Sieben übersichtliche Hauptgruppen: Vom Bild über Maske und Stege zum Export; NC bleibt ein Platzhalter.
-- Toleranzbegrenzte Bézierpfade: Geschützter Modus bis 0,1 mm; optional stärker glätten mit gezieltem zweitem Durchlauf.
-- Messwert und Originalvergleich: Maximale Konturabweichung, Knotenstatistik und cyanfarbene Referenz in der Vorschau.
-- Optionale Originalkontur im DXF: Eigener Referenzlayer; im Laserprogramm ausdrücklich von der Ausgabe ausschließen.
-- Bebilderter Schnellstart: Das Handballspieler-Beispiel und die aktualisierte Hilfe in fünf Sprachen.
-- Vertraute Werkzeuge bleiben: Motivgeneratoren, manuelle Stege, Projekte, Rückgängig und Offline-Lizenzierung.
+## Durchgängiger Ablauf
 
-## Hauptfunktionen
+Bild laden oder Motivprompt erstellen → Maske und Abmessungen → Stege → Bézier-Glättung mit einstellbarer Abweichung → SVG/DXF prüfen und speichern → Nesting → NC-Vorschau und Ausgabe.
 
-- PNG-, JPG-, BMP- und TIFF-Dateien laden
-- Schnittmotive aus Schwarz-Weiß-Masken erzeugen
-- **Gravur + Außenkontur** mit eingebettetem Rasterbild und separater Schnittkontur
-- Intelligente Hierarchie für Außenkonturen, Innenlöcher und verschachtelte Formen
-- Drei Konturmodi: nur außen, außen plus Innenlöcher oder alle Konturen
-- Automatische, kollisionsgeprüfte Brücken mit optional automatisch berechneter Breite
-- Brücken direkt in der Vorschau manuell setzen und gezielt löschen
-- Toleranzbegrenzte Béziervereinfachung pro Kontur mit einstellbaren Grenzwerten
-- Drei Exportqualitäten: schnell, hoch bis 3000 Pixel oder Originalauflösung
-- Automatische Exportprüfung mit verständlichen Warnungen und Reparaturvorschlägen
-- PNG-, SVG- und DXF-Export
-- Rückgängig/Wiederholen mit bis zu 20 Bearbeitungszuständen
-- Vollständige Projekte als `.lkfproj` speichern und später weiterbearbeiten
-- Oberfläche und Offline-Hilfe in Deutsch, Englisch, Französisch, Italienisch und Spanisch
-- Offline-Lizenzierung mit digitaler Ed25519-Signatur
+Die NC-Erzeugung für **DMG LASERTEC / Siemens** bietet DXF-Drehung, fünf Werkstücknullpunkte, kurze Eilwege, An- und Abfahrbewegungen, Postprozessoroptionen und die Vorschau der korrigierten Mittelpunktsbahn. G1/G2/G3 werden gelb, G0 rot dargestellt. Speicherort wählen, NC speichern und anschließend im Editor öffnen.
 
-## Typischer Arbeitsablauf
+## Fünf Sprachen und kostenlose Jahreslizenz
 
-1. Eigenes Bild laden oder mit einem der lokalen Promptgeneratoren einen geeigneten ImageGen-Prompt erstellen.
-2. Schnittmotiv oder **Gravur + Außenkontur** wählen.
-3. Schwarz-Schwelle, Invertierung, Glättung und Kleinteilentfernung einstellen.
-4. Maske und Konturen erzeugen.
-5. Inseln automatisch verbinden und Brücken bei Bedarf manuell korrigieren.
-6. Motivbreite und Exportqualität festlegen.
-7. Vorschau und Exportprüfung kontrollieren.
-8. Als PNG, SVG oder DXF exportieren.
+Installer, Oberfläche und Offline-Hilfe unterstützen Deutsch, Englisch, Französisch, Spanisch und Italienisch. Nach der Installation startet das Programm im Hauptmenü in der gewählten Installationssprache, auch wenn vorher eine andere Sprache gespeichert war. Spätere Änderungen unter Hilfe & Einstellungen bleiben bis zur nächsten Installation erhalten.
 
-## Konturfarben
+Jeder kann eine **kostenlose Jahreslizenz** anfordern, alle Funktionen ein Jahr lang uneingeschränkt testen und erhält die neueste Version.
 
-- Grün: innere Schnittkonturen, zuerst schneiden
-- Rot: äußere Schnittkontur, zuletzt schneiden
-- Blau: Gravur beziehungsweise Gravurvorschau
-- Grau: ignorierte Hilfskonturen
-- Gelb: gesetzte Brücken in der Vorschau
+**[Kontakt: oswald@steinernet.at](mailto:oswald@steinernet.at)**
 
-Die Farben unterstützen die Kontrolle. Die endgültige Zuordnung von Leistung, Geschwindigkeit, Fokus und Bearbeitungsreihenfolge erfolgt weiterhin in der jeweiligen Lasersoftware.
+## Installation und Grenzen dieser Version
 
-## Datenschutz und Internetzugriff
+Windows 10/11, 64 Bit. Python ist enthalten. Den `.exe`-Installer aus dem Release verwenden; die automatisch angebotenen „Source code“-Archive sind keine Installationspakete. Prüfsummen und Installationshinweise liegen beim Release. Der Installer ist nicht digital signiert.
 
-Bildverarbeitung, Konturerzeugung, Projekte und Lizenzprüfung arbeiten lokal. Bilder und Lizenzdaten werden nicht automatisch an ChatGPT oder andere Onlinedienste übertragen. Eine Internetverbindung und gegebenenfalls eine ChatGPT-Anmeldung werden nur benötigt, wenn ein optionaler ChatGPT-Link geöffnet wird.
+Nesting und NC werden noch nicht in `.lkfproj`-Dateien gespeichert; DXF und NC separat sichern. Die NC-Vorschau ist eine geometrische XY-Darstellung und keine vollständige Maschinensimulation. Einstellungen und NC-Programm vor der Fertigung an der Zielmaschine prüfen.
 
-## Lizenzierung
+Das öffentliche Repository enthält Produktinformationen und Hilfe, keinen Anwendungsquellcode oder private Lizenzwerkzeuge.
 
-Die Software kann 30 Tage getestet werden. Für die weitere Nutzung ist eine Lizenz erforderlich. Die Aktivierung erfolgt vollständig offline und ist an die Installations-ID gebunden. Die Kundenanwendung enthält ausschließlich den öffentlichen Ed25519-Prüfschlüssel; privates Schlüsselmaterial ist nicht Bestandteil des Installers.
-
-## Kompatibilität und Systemvoraussetzungen
-
-- Windows 10 oder Windows 11
-- 64-Bit-System
-- Typische Zielprogramme: Trotec Ruby, LightBurn, RDWorks, Epilog, xTool und andere Programme mit SVG- oder DXF-Import
-- Internet nur für die optionalen ChatGPT-Funktionen
-
-Maschinen interpretieren Farben, Linienbreiten und Geometrien unterschiedlich. Jede exportierte Datei muss deshalb vor der Fertigung in der Zielsoftware kontrolliert und zunächst mit sicheren Maschinenparametern getestet werden.
-
-## Autor
-
-Entwickelt von Oswald Steiner.
-
-## Aktuelle Hilfe
-
-[Hilfe & Schnellstart](https://stoni66.github.io/LaserCut_KonturFix/help/de/index.html#worked-example)
+Entwickelt von **Oswald Steiner**.
