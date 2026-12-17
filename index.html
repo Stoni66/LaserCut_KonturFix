@@ -1,69 +1,1404 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>LaserCut KonturFix V3.8.0 | Laser Cutting, Nesting &amp; NC</title>
-  <meta name="description" content="Prepare laser cutting designs, smooth SVG/DXF contours, nest parts and generate NC. LaserCut KonturFix V3.8.0 for Windows. Five languages. Free one-year license on request.">
-  <link rel="canonical" href="https://stoni66.github.io/LaserCut_KonturFix/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="LaserCut KonturFix V3.8.0 — Integrated Nesting">
-  <meta property="og:description" content="From artwork to cutting contours, nesting and NC. Watch the new introduction and download the multilingual Windows installer.">
-  <meta property="og:url" content="https://stoni66.github.io/LaserCut_KonturFix/">
-  <meta property="og:image" content="https://stoni66.github.io/LaserCut_KonturFix/assets/v3.8.0/promo.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <style>
-    :root{color-scheme:dark;--bg:#08121b;--panel:#112332;--text:#f0f5fb;--muted:#b3c7d7;--accent:#48d0db;--line:#294455}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,sans-serif}a{color:var(--accent)}a:hover{text-decoration:none}a:focus-visible,select:focus-visible{outline:3px solid #ffd166;outline-offset:4px}.wrap{max-width:1160px;margin:auto;padding:0 28px}header{display:flex;gap:24px;justify-content:space-between;align-items:center;padding-top:28px!important;padding-bottom:28px!important;border-bottom:1px solid var(--line)}.brand{font-weight:750;color:var(--text);text-decoration:none;letter-spacing:.02em}.brand span{color:#ff2853}select{background:var(--panel);color:var(--text);border:1px solid var(--line);padding:9px 12px;border-radius:6px;font:inherit}main{padding-bottom:64px!important}.hero{padding:64px 0 32px}.version{color:var(--accent);font-size:14px;font-weight:750;letter-spacing:.12em}h1{max-width:900px;font-size:clamp(36px,6vw,66px);line-height:1.12;margin:20px 0 24px;letter-spacing:-.035em}.lead{max-width:760px;font-size:21px;color:var(--muted)}.actions{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0}.button{display:inline-block;text-decoration:none;font-weight:700;border:1px solid var(--line);border-radius:7px;padding:13px 20px;background:var(--panel);color:var(--text)}.primary{background:var(--accent);color:#08121b;border-color:var(--accent)}.small{font-size:14px;color:var(--muted)}.promo{display:block;margin:30px 0 44px}.promo img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--panel);padding:28px;border:1px solid var(--line);border-radius:10px}.card h2{font-size:22px;line-height:1.3;margin:0 0 16px}.card p{color:var(--muted);margin:0}.number{display:block;color:var(--accent);font-size:13px;margin-bottom:18px;font-weight:750}.license{border-top:1px solid var(--line);margin-top:48px;padding-top:28px}.license h2{font-size:30px}.limits{border-left:3px solid var(--line);padding-left:18px;margin-top:35px}footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}footer .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}@media(max-width:780px){.grid{grid-template-columns:1fr}.hero{padding-top:34px}header{align-items:flex-start}.wrap{padding:0 20px}.lead{font-size:19px}}
-  </style>
-</head>
-<body>
-  <header class="wrap"><a class="brand" href="./">LaserCut Kontur<span>Fix</span></a><select id="language" aria-label="Language"><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="it">Italiano</option></select></header>
-  <main class="wrap">
-    <section class="hero">
-      <div class="version">V3.8.0 · WINDOWS · 5 LANGUAGES</div>
-      <h1 data-t="title">From artwork to contours, nesting and NC.</h1>
-      <p class="lead" data-t="lead">Prepare your design. Arrange your parts. Bring the complete sheet into NC generation — in one connected workflow.</p>
-      <div class="actions"><a class="button primary" data-t="download" href="https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.0.0/LaserCut_KonturFix_v4_0_0_multilingual_Setup.exe">Download V4.0.0</a><a class="button" data-t="watch" href="https://youtu.be/frJAzvalcjk">Watch the 106-second introduction</a></div>
-      <p class="small" data-t="system">Windows 10/11, 64-bit. Python included. Installer, interface and offline help in five languages.</p>
-    </section>
-    <a class="promo" href="https://youtu.be/frJAzvalcjk" aria-label="LaserCut KonturFix V3.8.0 promotion video"><img src="assets/v3.8.0/promo.png" width="1920" height="1080" alt="LaserCut KonturFix V3.8.0 — integrated nesting"></a>
-    <section class="grid">
-      <article class="card"><span class="number">01</span><h2 data-t="prepTitle">Prepare the cutting contours</h2><p data-t="prep">Create masks from images, connect islands with bridges, smooth Bézier paths with an adjustable tolerance, and export SVG or DXF.</p></article>
-      <article class="card"><span class="number">02 · NEW</span><h2 data-t="nestTitle">Nest multiple designs</h2><p data-t="nest">Set quantities, sheet size, clearances and rotations. Largest designs are placed first; smaller parts fill free areas. Move and rotate copies with clearance checks.</p></article>
-      <article class="card"><span class="number">03</span><h2 data-t="ncTitle">Send the sheet to NC</h2><p data-t="nc">Keep the full sheet size without adding another allowance. Choose one of five work origins, review the cutting sequence and create NC with the DMG LASERTEC / Siemens postprocessor.</p></article>
-    </section>
-    <section class="license"><h2 data-t="licenseTitle">Try every feature for one year.</h2><p data-t="license">Anyone can request a free one-year license, test every feature without restrictions and receive the latest version.</p><a class="button primary" href="mailto:oswald@steinernet.at">oswald@steinernet.at</a><div class="actions"><a id="help" data-t="help" href="help/en/index.html">Read the help</a><span>·</span><a data-t="release" href="https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v3.8.0">Release notes &amp; checksums</a></div></section>
-    <p class="small limits" data-t="limits">Nesting and NC sessions are not yet stored in project files; save DXF and NC output separately. The preview shows geometric XY motion, not a full machine simulation. Verify the program and machine settings before production. The installer is unsigned.</p>
-  </main>
-  <footer><div class="wrap"><span>Developed by Oswald Steiner</span><a href="https://github.com/Stoni66/LaserCut_KonturFix">GitHub</a><a href="plugin.html" data-t="plugins">Cutting plugin</a><a href="engraving-plugin.html" data-t="engraving">Engraving plugin</a><a href="mailto:oswald@steinernet.at">oswald@steinernet.at</a></div></footer>
-  <script>
-    const translations = {
-      en: {},
-      de: {title:'Vom Bild zu Schnittkonturen, Nesting und NC.',lead:'Motiv vorbereiten. Teile anordnen. Die gesamte Materialplatte an die NC-Erzeugung übergeben – in einem durchgängigen Ablauf.',download:'V4.0.0 herunterladen',watch:'Das neue Video ansehen · 106 Sekunden',system:'Windows 10/11, 64 Bit. Python enthalten. Installer, Oberfläche und Offline-Hilfe in fünf Sprachen.',prepTitle:'Schnittkonturen vorbereiten',prep:'Masken aus Bildern erstellen, Inseln mit Stegen verbinden, Bézier-Pfade mit einstellbarer Abweichung glätten und SVG oder DXF exportieren.',nestTitle:'Mehrere Motive anordnen',nest:'Stückzahlen, Plattengröße, Abstände und Drehungen festlegen. Größte Motive zuerst; kleinere füllen freie Bereiche. Kopien mit Abstandsprüfung verschieben und drehen.',ncTitle:'Materialplatte an NC übergeben',nc:'Die vollständige Plattengröße ohne zusätzliches Aufmaß übernehmen. Einen von fünf Nullpunkten wählen, die Schnittfolge prüfen und NC mit dem Postprozessor DMG LASERTEC / Siemens erstellen.',licenseTitle:'Alle Funktionen ein Jahr lang testen.',license:'Jeder kann eine kostenlose Jahreslizenz anfordern, sämtliche Funktionen uneingeschränkt testen und erhält die neueste Version.',help:'Hilfe lesen',release:'Versionshinweise und Prüfsummen',limits:'Nesting und NC werden noch nicht in Projektdateien gespeichert; DXF und NC separat sichern. Die Vorschau zeigt den geometrischen XY-Ablauf, keine vollständige Maschinensimulation. Programm und Maschineneinstellungen vor der Fertigung prüfen. Der Installer ist nicht digital signiert.',plugins:'Cutting-Plugin',engraving:'Gravur-Plugin'},
-      fr: {title:'Du motif aux contours, à l’imbrication et à la CN.',lead:'Préparez votre motif. Disposez vos pièces. Transférez la plaque complète vers la génération CN dans un flux de travail continu.',download:'Télécharger V4.0.0',watch:'Voir la présentation · 106 secondes',system:'Windows 10/11, 64 bits. Python inclus. Installateur, interface et aide hors ligne en cinq langues.',prepTitle:'Préparer les contours',prep:'Créez des masques à partir d’images, reliez les îlots par des ponts, lissez les courbes de Bézier avec une tolérance réglable et exportez en SVG ou DXF.',nestTitle:'Imbriquer plusieurs motifs',nest:'Définissez quantités, dimensions de plaque, espacements et rotations. Les grands motifs sont placés d’abord ; les petits occupent les espaces libres. Déplacez et tournez les copies avec contrôle des espacements.',ncTitle:'Transférer la plaque en CN',nc:'Conservez toute la plaque sans ajouter de surépaisseur. Choisissez parmi cinq origines pièce, vérifiez l’ordre de découpe et générez la CN avec le postprocesseur DMG LASERTEC / Siemens.',licenseTitle:'Testez toutes les fonctions pendant un an.',license:'Tout le monde peut demander une licence gratuite d’un an, tester toutes les fonctions sans restriction et recevoir la dernière version.',help:'Consulter l’aide',release:'Notes de version et sommes de contrôle',limits:'Les sessions d’imbrication et de CN ne sont pas encore enregistrées dans les fichiers projet ; sauvegardez DXF et CN séparément. L’aperçu géométrique XY n’est pas une simulation complète de la machine. Vérifiez programme et paramètres avant fabrication. L’installateur n’est pas signé numériquement.',plugins:'Plugin de découpe',engraving:'Plugin de gravure'},
-      es: {title:'Del diseño a los contornos, el anidado y el CN.',lead:'Prepare su diseño. Distribuya sus piezas. Envíe la placa completa a la generación CN en un flujo de trabajo continuo.',download:'Descargar V4.0.0',watch:'Ver la presentación · 106 segundos',system:'Windows 10/11 de 64 bits. Python incluido. Instalador, interfaz y ayuda sin conexión en cinco idiomas.',prepTitle:'Preparar los contornos',prep:'Cree máscaras a partir de imágenes, conecte islas mediante puentes, suavice curvas Bézier con tolerancia ajustable y exporte SVG o DXF.',nestTitle:'Anidar varios diseños',nest:'Defina cantidades, tamaño de placa, separaciones y giros. Primero se colocan los diseños mayores; los pequeños ocupan los espacios libres. Mueva y gire las copias con comprobación de distancias.',ncTitle:'Enviar la placa a CN',nc:'Conserve toda la placa sin añadir otra sobremedida. Elija uno de cinco ceros de pieza, revise la secuencia y genere CN con el postprocesador DMG LASERTEC / Siemens.',licenseTitle:'Pruebe todas las funciones durante un año.',license:'Cualquier persona puede solicitar una licencia gratuita de un año, probar todas las funciones sin restricciones y recibir la última versión.',help:'Leer la ayuda',release:'Novedades y sumas de comprobación',limits:'Las sesiones de anidado y CN aún no se guardan en archivos de proyecto; guarde DXF y CN por separado. La vista XY geométrica no es una simulación completa de máquina. Verifique el programa y los ajustes antes de fabricar. El instalador no está firmado digitalmente.',plugins:'Plugin de corte',engraving:'Plugin de grabado'},
-      it: {title:'Dal disegno ai contorni, al nesting e al CN.',lead:'Prepara il motivo. Disponi i pezzi. Trasferisci l’intera lastra alla generazione CN in un flusso di lavoro continuo.',download:'Scarica V4.0.0',watch:'Guarda la presentazione · 106 secondi',system:'Windows 10/11 a 64 bit. Python incluso. Installatore, interfaccia e guida offline in cinque lingue.',prepTitle:'Prepara i contorni di taglio',prep:'Crea maschere dalle immagini, collega le isole con ponti, leviga le curve di Bézier con una tolleranza regolabile ed esporta SVG o DXF.',nestTitle:'Disponi più motivi',nest:'Imposta quantità, dimensioni della lastra, distanze e rotazioni. I motivi più grandi vengono posizionati per primi; i piccoli riempiono gli spazi liberi. Sposta e ruota le copie con verifica delle distanze.',ncTitle:'Trasferisci la lastra al CN',nc:'Mantieni tutta la lastra senza aggiungere altro sovrametallo. Scegli tra cinque origini pezzo, controlla la sequenza e genera CN con il postprocessore DMG LASERTEC / Siemens.',licenseTitle:'Prova tutte le funzioni per un anno.',license:'Chiunque può richiedere una licenza gratuita di un anno, provare tutte le funzioni senza limitazioni e ricevere la versione più recente.',help:'Leggi la guida',release:'Novità e checksum',limits:'Le sessioni di nesting e CN non sono ancora salvate nei file di progetto; salva DXF e CN separatamente. L’anteprima geometrica XY non è una simulazione completa della macchina. Verifica programma e impostazioni prima della produzione. L’installatore non è firmato digitalmente.',plugins:'Plugin di taglio',engraving:'Plugin di incisione'}
-    };
-    const nodes = [...document.querySelectorAll('[data-t]')];
-    const english = Object.fromEntries(nodes.map(node => [node.dataset.t, node.textContent]));
-    translations.en = english;
-    function setLanguage(code) {
-      if (!Object.hasOwn(translations, code)) code = 'en';
-      document.documentElement.lang = code;
-      document.querySelector('#language').value = code;
-      nodes.forEach(node => { node.textContent = translations[code][node.dataset.t] || english[node.dataset.t]; });
-      document.querySelector('#help').href = `help/${code}/index.html`;
-      document.querySelector('.version').textContent = `V3.8.0 · WINDOWS · ${{en:'5 LANGUAGES',de:'5 SPRACHEN',fr:'5 LANGUES',es:'5 IDIOMAS',it:'5 LINGUE'}[code]}`;
-      document.querySelectorAll('.number')[1].textContent = `02 · ${{en:'NEW',de:'NEU',fr:'NOUVEAU',es:'NUEVO',it:'NUOVO'}[code]}`;
-      document.querySelector('#language').setAttribute('aria-label', {en:'Language',de:'Sprache',fr:'Langue',es:'Idioma',it:'Lingua'}[code]);
-      try { localStorage.setItem('konturfix-language', code); } catch {}
-    }
-    let initialLanguage = 'en';
-    try { initialLanguage = localStorage.getItem('konturfix-language') || 'en'; } catch {}
-    const queryLanguage = new URLSearchParams(location.search).get('lang');
-    setLanguage(queryLanguage || initialLanguage);
-    document.querySelector('#language').addEventListener('change', event => setLanguage(event.target.value));
-  </script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LaserCut KonturFix V4.2.0 — Laser cutting, nesting and NC</title>
+    <meta
+      name="description"
+      content="Turn artwork into smooth laser paths. Nest parts on new or leftover sheets and export SVG, DXF or NC. All features free for one year. Windows 10/11 x64."
+    />
+    <meta name="theme-color" content="#0a0b0e" />
+    <link rel="canonical" href="https://stoni66.github.io/LaserCut_KonturFix/" />
+    <link rel="icon" href="assets/v4.2.0/mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/v4.2.0/manrope.woff2" as="font" type="font/woff2" crossorigin />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="LaserCut KonturFix V4.2.0 — Laser cutting, nesting &amp; NC" />
+    <meta
+      property="og:description"
+      content="Turn artwork into smooth laser paths. Nest parts on new or leftover sheets and export SVG, DXF or NC. All features free for one year."
+    />
+    <meta property="og:url" content="https://stoni66.github.io/LaserCut_KonturFix/" />
+    <meta
+      property="og:image"
+      content="https://stoni66.github.io/LaserCut_KonturFix/assets/v4.2.0/preview.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Illustration of a wolf, from a Bézier drawing to a laser-cut metal design."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="assets/v4.2.0/main.css" />
+    <noscript
+      ><style>
+        .motion,
+        .scrub,
+        .scene input,
+        #replay,
+        .language,
+        #toggle {
+          display: none !important;
+        }
+        nav {
+          display: flex;
+          position: static;
+          flex-wrap: wrap;
+          gap: 14px;
+          padding: 0;
+          background: transparent;
+          box-shadow: none;
+        }
+        .row {
+          flex-wrap: wrap;
+          padding-block: 14px;
+        }
+        nav a {
+          padding: 0;
+        }
+      </style></noscript
+    >
+    <script defer src="assets/v4.2.0/languages.js"></script>
+    <script defer src="assets/v4.2.0/main.js"></script>
+  </head>
+  <body id="top">
+    <a href="#main" class="skip"><span data-text="skip">Skip to content</span></a>
+    <header class="mast">
+      <div class="wrap row">
+        <a class="brand" href="#top"
+          ><img src="assets/v4.2.0/mark.svg" width="38" height="38" alt="" /><span
+            >LaserCut Kontur<b>Fix</b></span
+          ></a
+        >
+        <nav id="nav">
+          <a href="#workflow"><span data-text="features">Workflow</span></a>
+          <a href="#new"><span data-text="new">What’s new</span></a>
+          <a href="#learn"><span data-text="learn">Tutorials</span></a>
+          <a class="" data-guide="" href="help/en/index.html"
+            ><span data-text="help">Help</span
+            ><svg
+              class="ico"
+              aria-hidden="true"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+        </nav>
+        <div class="tools">
+          <label class="language"
+            ><svg
+              class="ico"
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <circle cx="12" cy="12" r="9.5" />
+              <ellipse cx="12" cy="12" rx="4.4" ry="9.5" />
+              <path d="M3 12h18" /></svg
+            ><span id="locale">EN</span
+            ><svg
+              class="ico"
+              aria-hidden="true"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="m6 9 6 6 6-6" /></svg
+            ><select id="language" data-label="language" aria-label="Language">
+              <option value="en">English</option>
+              <option value="de">Deutsch</option>
+              <option value="fr">Français</option>
+              <option value="es">Español</option>
+              <option value="it">Italiano</option>
+              <option value="pt">Português (Portugal)</option>
+              <option value="ptbr">Português (Brasil)</option>
+            </select></label
+          >
+          <a href="https://github.com/Stoni66/LaserCut_KonturFix" class="github" aria-label="GitHub"
+            ><svg
+              class="ico"
+              aria-hidden="true"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path
+                stroke="none"
+                fill="currentColor"
+                d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.56v-2.21c-3.25.7-3.93-1.36-3.93-1.36-.52-1.36-1.3-1.7-1.3-1.7-1.06-.74.08-.73.08-.73 1.18.08 1.8 1.2 1.8 1.2 1.05 1.8 2.74 1.28 3.4.97.1-.75.4-1.27.74-1.56-2.6-.3-5.32-1.3-5.32-5.8 0-1.3.46-2.34 1.2-3.17-.12-.29-.52-1.49.12-3.1 0 0 .99-.31 3.22 1.21a11 11 0 0 1 5.87 0c2.22-1.52 3.21-1.21 3.21-1.21.64 1.61.24 2.81.12 3.1a4.6 4.6 0 0 1 1.2 3.16c0 4.52-2.74 5.51-5.34 5.8.42.36.79 1.08.79 2.19v3.21c0 .32.2.68.8.56A11.7 11.7 0 0 0 12 .6Z"
+              /></svg
+            ><span>GitHub</span
+            ><svg
+              class="ico"
+              aria-hidden="true"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+          <button
+            type="button"
+            id="toggle"
+            aria-controls="nav"
+            aria-expanded="false"
+            data-label="menu"
+            aria-label="Menu"
+          >
+            <svg
+              class="ico"
+              aria-hidden="true"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M3 6h18M3 12h18M3 18h18" /></svg
+            ><svg
+              class="ico"
+              aria-hidden="true"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M5 5l14 14M19 5 5 19" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap stage">
+          <div class="pitch">
+            <a href="#new" class="version"
+              ><i></i><span data-text="version">Version 4.2.0</span
+              ><svg
+                class="ico"
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path d="M4 12h16m-6-6 6 6-6 6" /></svg
+            ></a>
+            <h1>LaserCut<br />Kontur<span>Fix</span></h1>
+            <p class="lead" data-text="intro">
+              Turn artwork into smooth laser paths. Nest parts on new or leftover sheets and export SVG, DXF
+              or NC.
+            </p>
+            <div class="actions">
+              <a
+                class="button primary"
+                href="https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/LaserCut_KonturFix_v4_2_0_multilingual_Setup.exe"
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" /></svg
+                ><span data-text="download">Download for Windows</span></a
+              ><a
+                class="button demo"
+                href="https://www.youtube.com/watch?v=q5LJA90gDKs"
+                data-youtube="q5LJA90gDKs"
+                data-lesson="V4.0.0 · Bézier"
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="17"
+                  height="17"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke-width="1"
+                    d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                  /></svg
+                ><span data-text="watch">Watch demo</span></a
+              >
+            </div>
+            <div class="system">
+              <svg
+                class="ico"
+                aria-hidden="true"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path
+                  fill="currentColor"
+                  stroke="none"
+                  d="M2 2h9.2v9.2H2zM12.8 2H22v9.2h-9.2zM2 12.8h9.2V22H2zM12.8 12.8H22V22h-9.2z"
+                /></svg
+              ><span>Windows 10/11 · x64</span><i></i
+              ><span data-text="trial">All features free for one year</span>
+            </div>
+          </div>
+          <div class="hero-visual" id="comparison">
+            <div class="scene">
+              <img
+                class="metal"
+                width="1536"
+                height="1024"
+                src="assets/v4.2.0/wolf-1536.webp"
+                srcset="assets/v4.2.0/wolf-960.webp 960w, assets/v4.2.0/wolf-1536.webp 1536w"
+                sizes="(max-width: 720px) 117vw, 67vw"
+                fetchpriority="high"
+                alt="Illustration of a wolf, from a Bézier drawing to a laser-cut metal design."
+                data-alt="alt"
+              />
+              <div class="light"></div>
+              <canvas id="sparks" width="590" height="580" aria-hidden="true"></canvas>
+              <img
+                class="vector"
+                src="assets/v4.2.0/contours.svg"
+                width="1536"
+                height="1024"
+                draggable="false"
+                alt=""
+              />
+              <div class="shade"></div>
+              <div class="scrub" aria-hidden="true">
+                <span
+                  ><svg
+                    class="ico"
+                    aria-hidden="true"
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.85"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    fill="none"
+                  >
+                    <path d="m8 7-5 5 5 5m8 0 5-5-5-5" /></svg
+                ></span>
+              </div>
+              <input
+                type="range"
+                id="split"
+                min="0"
+                max="100"
+                step="0.5"
+                value="34"
+                aria-label="Drag to compare vector paths and metal"
+                data-label="compare"
+              />
+            </div>
+            <button class="motion" type="button" aria-label="Pause animation" data-label="motion" id="motion">
+              <svg
+                class="ico hold"
+                aria-hidden="true"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path stroke-width="3.6" d="M8.5 5v14m7-14v14" /></svg
+              ><svg
+                class="ico go"
+                aria-hidden="true"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path
+                  fill="currentColor"
+                  stroke-width="1"
+                  d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="workflow" id="workflow">
+        <div class="wrap steps">
+          <a class="step" data-guide="#prompts" href="help/en/index.html#prompts"
+            ><svg
+              aria-hidden="true"
+              class="step-ico"
+              viewBox="0 0 48 48"
+              width="46"
+              height="46"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.25"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M7 24 4 11a3 3 0 0 1 2-3l14-3m18 16v17a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V17a3 3 0 0 1 3-3h15"
+              />
+              <circle cx="15" cy="23" r="3" />
+              <path
+                d="m6 37 12-8 6 4 6-7 8 7M34 3c.75 6 2.7 8.3 9 9-6.3.7-8.25 3-9 9-.75-6-2.7-8.3-9-9 6.3-.7 8.25-3 9-9z"
+              />
+            </svg>
+            <div>
+              <h2><span data-text="f1">Design</span></h2>
+              <p><span data-text="s1">Cutting &amp; engraving</span></p>
+            </div>
+            <svg
+              class="ico"
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+          <a class="step" data-guide="#smoothing" href="help/en/index.html#smoothing"
+            ><svg
+              aria-hidden="true"
+              class="step-ico"
+              viewBox="0 0 48 48"
+              width="46"
+              height="46"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.25"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M8 33c2-13 4-20 13-20 11 0 11 13 18 13M5 13h13m7 0h13M8 32V21m31 8v10" />
+              <rect x="18" y="9" width="7" height="7" />
+              <rect x="4" y="33" width="7" height="7" />
+              <rect x="36" y="23" width="7" height="7" />
+              <circle cx="5" cy="13" r="2.4" />
+              <circle cx="39" cy="13" r="2.4" />
+            </svg>
+            <div>
+              <h2><span data-text="f2">Edit paths</span></h2>
+              <p><span data-text="s2">Bézier curves &amp; bridges</span></p>
+            </div>
+            <svg
+              class="ico"
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+          <a class="step" data-guide="#nesting-draft" href="help/en/index.html#nesting-draft"
+            ><svg
+              aria-hidden="true"
+              class="step-ico"
+              viewBox="0 0 48 48"
+              width="46"
+              height="46"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.25"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="4" y="5" width="39" height="37" rx="3" />
+              <path d="M20 10H9v27h17v-9h-6z" />
+              <path d="M26 10h12v11H26z" />
+              <circle cx="34.5" cy="32" r="4" />
+            </svg>
+            <div>
+              <h2><span data-text="f3">Nest parts</span></h2>
+              <p><span data-text="s3">Sheets &amp; remnants</span></p>
+            </div>
+            <svg
+              class="ico"
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+          <a class="step" data-guide="#export" href="help/en/index.html#export"
+            ><svg
+              aria-hidden="true"
+              class="step-ico"
+              viewBox="0 0 48 48"
+              width="46"
+              height="46"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.25"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M12 5h24v5H12zM15 10v6l6 7h6l6-7v-6M24 23v9m-5-4 5 4 5-4M4 39h36l4-4M6 29l8 3m-2-9 5 3m25 3-8 3m2-9-5 3"
+              />
+            </svg>
+            <div>
+              <h2><span data-text="f4">Export</span></h2>
+              <p><span data-text="s4">SVG, DXF &amp; NC</span></p>
+            </div>
+            <svg
+              class="ico"
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+        </div>
+      </section>
+      <section id="new" class="new wrap">
+        <div class="section-head">
+          <h2><span data-text="latest">What’s new in</span> <strong>4.2.0</strong></h2>
+          <a href="https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v4.2.0" class="link"
+            ><span data-text="notes">Release notes</span
+            ><svg
+              class="ico"
+              aria-hidden="true"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+        </div>
+        <div class="showcase">
+          <div class="demos">
+            <figure data-art="1">
+              <svg
+                class="visual"
+                viewBox="0 0 600 350"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M44 38v-12h12m488 0h12v12M44 312v12h12m488 0h12v-12"
+                  fill="none"
+                  stroke="#58616c"
+                  stroke-width="1.6"
+                />
+                <defs>
+                  <pattern
+                    id="hatch"
+                    width="9"
+                    height="9"
+                    patternUnits="userSpaceOnUse"
+                    patternTransform="rotate(45)"
+                  >
+                    <rect width="9" height="9" fill="#0e1217" />
+                    <path d="M1 0V9" stroke="#353d45" stroke-width="2" />
+                  </pattern>
+                </defs>
+                <rect x="64" y="44" width="472" height="263" stroke="#c1c8ce" fill="#202830" rx="3" />
+                <g transform="translate(123 91)">
+                  <path fill="url(#hatch)" stroke="#727e8c" d="M-42-36h70l16 15v57h-88v-69Z" />
+                  <path d="M-35-27l62 55m-62 0 62-55" stroke="#56606c" opacity=".6" />
+                </g>
+                <g transform="translate(230 91)">
+                  <path fill="url(#hatch)" stroke="#727e8c" d="M-42-36h70l16 15v57h-88v-69Z" />
+                  <path d="M-35-27l62 55m-62 0 62-55" stroke="#56606c" opacity=".6" />
+                </g>
+                <g transform="translate(337 91)">
+                  <path fill="url(#hatch)" stroke="#727e8c" d="M-42-36h70l16 15v57h-88v-69Z" />
+                  <path d="M-35-27l62 55m-62 0 62-55" stroke="#56606c" opacity=".6" />
+                </g>
+                <g transform="translate(123 175)">
+                  <path fill="url(#hatch)" stroke="#727e8c" d="M-42-36h70l16 15v57h-88v-69Z" />
+                  <path d="M-35-27l62 55m-62 0 62-55" stroke="#56606c" opacity=".6" />
+                </g>
+                <g transform="translate(230 175)">
+                  <path fill="url(#hatch)" stroke="#727e8c" d="M-42-36h70l16 15v57h-88v-69Z" />
+                  <path d="M-35-27l62 55m-62 0 62-55" stroke="#56606c" opacity=".6" />
+                </g>
+                <g transform="translate(123 259)">
+                  <path fill="url(#hatch)" stroke="#727e8c" d="M-42-36h70l16 15v57h-88v-69Z" />
+                  <path d="M-35-27l62 55m-62 0 62-55" stroke="#56606c" opacity=".6" />
+                </g>
+                <g transform="translate(230 259)">
+                  <path fill="url(#hatch)" stroke="#727e8c" d="M-42-36h70l16 15v57h-88v-69Z" />
+                  <path d="M-35-27l62 55m-62 0 62-55" stroke="#56606c" opacity=".6" />
+                </g>
+                <g stroke="#ff8244" stroke-width="2.4">
+                  <g transform="translate(436 94)">
+                    <g class="part" style="--i: 0">
+                      <path d="M-33-21L0-39L33-21V21L0 39L-33 21Z" fill="#ff6926" fill-opacity=".15" />
+                      <circle r="14" />
+                      <path d="M-23-13V13M22-13V13M-12-21h24m0 42h-24" />
+                    </g>
+                  </g>
+                  <g transform="translate(481 175)">
+                    <g class="part" style="--i: 1">
+                      <path d="M-33-21L0-39L33-21V21L0 39L-33 21Z" fill="#ff6926" fill-opacity=".15" />
+                      <circle r="14" />
+                      <path d="M-23-13V13M22-13V13M-12-21h24m0 42h-24" />
+                    </g>
+                  </g>
+                  <g transform="translate(436 255)">
+                    <g class="part" style="--i: 2">
+                      <path d="M-33-21L0-39L33-21V21L0 39L-33 21Z" fill="#ff6926" fill-opacity=".15" />
+                      <circle r="14" />
+                      <path d="M-23-13V13M22-13V13M-12-21h24m0 42h-24" />
+                    </g>
+                  </g>
+                  <g transform="translate(345 175)">
+                    <g class="part" style="--i: 3">
+                      <path d="M-33-21L0-39L33-21V21L0 39L-33 21Z" fill="#ff6926" fill-opacity=".15" />
+                      <circle r="14" />
+                      <path d="M-23-13V13M22-13V13M-12-21h24m0 42h-24" />
+                    </g>
+                  </g>
+                  <g transform="translate(345 255)">
+                    <g class="part" style="--i: 4">
+                      <path d="M-33-21L0-39L33-21V21L0 39L-33 21Z" fill="#ff6926" fill-opacity=".15" />
+                      <circle r="14" />
+                      <path d="M-23-13V13M22-13V13M-12-21h24m0 42h-24" />
+                    </g>
+                  </g>
+                </g>
+              </svg>
+              <figcaption>
+                <span><span data-text="used">Previous cuts</span></span
+                ><span><span data-text="next">New parts</span></span
+                ><button type="button" id="replay">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    width="16"
+                    height="16"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 3v7h7M4 10a8 8 0 1 1 1 7" /></svg
+                  ><span data-text="replay">Replay</span>
+                </button>
+              </figcaption>
+            </figure>
+            <figure data-art="2" hidden>
+              <svg
+                class="visual"
+                viewBox="0 0 600 350"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M44 38v-12h12m488 0h12v12M44 312v12h12m488 0h12v-12"
+                  fill="none"
+                  stroke="#58616c"
+                  stroke-width="1.6"
+                />
+                <g transform="translate(302 162)" stroke-width="2">
+                  <circle r="118" stroke="#535962" />
+                  <circle cx="33" cy="-43" r="30" fill="#ff793c" opacity=".84" />
+                  <path
+                    stroke="#ff8654"
+                    stroke-width="3"
+                    class="draw"
+                    d="M-117 9l45-33 18 13 45-62 26 50 19 14 21-11 58 42M-55-12l15-2 6-11 9 5 14-20 8 17 14-10M-87 79l39-21-27 1 14-16h-10l16-22 13 22h-10l12 17h18l22-8 13 19 41-9 31 20M-3 113l24-20-12-8 34-14M62 61l14-18H64l19-29 15 29H88l7 12M-100 42l12-17-7 1 12-22 11 19M-10 52L-3 36l-10 3L5 9l17 30-11-4 12 16M-7-36L8-18 18-20M2 0L36-5l47 25"
+                  />
+                  <path
+                    stroke="#86909a"
+                    d="m-114 33 43-7m101 64 25-8m-99-5h29m30 13h-20M-87-50h42m8-30h15m-20 6h-23M70-41h24m-30 6h29"
+                  />
+                </g>
+                <g fill="#1d2128" stroke="#4e535d">
+                  <rect x="104" y="262" width="162" height="48" rx="12" />
+                  <rect x="282" y="262" width="212" height="48" rx="12" />
+                </g>
+                <g fill="#fff" font-size="19" text-anchor="middle" font-weight="600">
+                  <text x="185" y="292">ChatGPT</text>
+                  <text x="388" y="292">Nano Banana</text>
+                </g>
+              </svg>
+            </figure>
+            <figure data-art="3" hidden>
+              <svg
+                class="visual"
+                viewBox="0 0 600 350"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M44 38v-12h12m488 0h12v12M44 312v12h12m488 0h12v-12"
+                  fill="none"
+                  stroke="#58616c"
+                  stroke-width="1.6"
+                />
+                <path
+                  stroke="#657283"
+                  stroke-width="2"
+                  d="M70 228H70V270H80V270H90V270H100V270H110V260H120V260H130V250H140V240H150V240H160V230H170V220H180V210H190V200H200V190H210V180H220V170H230V160H240V150H250V140H260V130H270V120H280V110H290V110H300V110H310V110H320V110H330V120H340V130H350V140H360V150H370V160H380V170H390V180H400V190H410V200H420V210H430V220H440V230H450V240H460V240H470V250H480V260H490V260H500V270H510V270H520V270H530V270M70 132H70V220H80V220H90V210H100V210H110V210H120V200H130V190H140V190H150V180H160V170H170V160H180V150H190V140H200V130H210V120H220V120H230V110H240V100H250V100H260V100H270V100H280V100H290V100H300V100H310V100H320V100H330V100H340V100H350V100H360V100H370V110H380V120H390V120H400V130H410V140H420V150H430V160H440V170H450V180H460V190H470V190H480V200H490V210H500V210H510V210H520V220H530V220"
+                />
+                <path
+                  class="draw"
+                  stroke-width="3"
+                  stroke="#ff753b"
+                  d="M70 217C188 217 182 77 300 77S412 217 530 217M70 273C188 273 182 133 300 133S412 273 530 273"
+                />
+                <path
+                  stroke="#e7eced"
+                  stroke-width="2"
+                  d="M300 82v47m-6-41 6-6 6 6m-12 35 6 6 6-6M182 77h236"
+                />
+                <g fill="#22262b" stroke="#ff9453" stroke-width="2">
+                  <circle cx="182" cy="77" r="5" />
+                  <circle cx="418" cy="77" r="5" />
+                  <rect x="294" y="71" width="12" height="12" />
+                </g>
+              </svg>
+            </figure>
+            <figure data-art="4" hidden>
+              <svg
+                class="visual"
+                viewBox="0 0 600 350"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M44 38v-12h12m488 0h12v12M44 312v12h12m488 0h12v-12"
+                  fill="none"
+                  stroke="#58616c"
+                  stroke-width="1.6"
+                />
+                <g transform="translate(300 175)" stroke="#535f6b" stroke-width="1.8">
+                  <circle r="108" />
+                  <ellipse rx="48" ry="108" />
+                  <ellipse rx="85" ry="108" />
+                  <path d="M-108 0H108M0-108V108M-90-57q90 30 180 0M-90 57q90-30 180 0" />
+                </g>
+                <g transform="translate(162 98)">
+                  <g class="part" style="--i: 0">
+                    <rect x="-28" y="-20" width="56" height="40" rx="10" fill="#191d23" stroke="#767d83" />
+                    <text fill="#eff3f4" font-weight="700" font-size="18" text-anchor="middle" y="6">DE</text>
+                  </g>
+                </g>
+                <g transform="translate(285 65)">
+                  <g class="part" style="--i: 1">
+                    <rect x="-28" y="-20" width="56" height="40" rx="10" fill="#191d23" stroke="#767d83" />
+                    <text fill="#eff3f4" font-weight="700" font-size="18" text-anchor="middle" y="6">EN</text>
+                  </g>
+                </g>
+                <g transform="translate(428 99)">
+                  <g class="part" style="--i: 2">
+                    <rect x="-28" y="-20" width="56" height="40" rx="10" fill="#191d23" stroke="#767d83" />
+                    <text fill="#eff3f4" font-weight="700" font-size="18" text-anchor="middle" y="6">FR</text>
+                  </g>
+                </g>
+                <g transform="translate(125 210)">
+                  <g class="part" style="--i: 3">
+                    <rect x="-28" y="-20" width="56" height="40" rx="10" fill="#191d23" stroke="#767d83" />
+                    <text fill="#eff3f4" font-weight="700" font-size="18" text-anchor="middle" y="6">ES</text>
+                  </g>
+                </g>
+                <g transform="translate(465 218)">
+                  <g class="part" style="--i: 4">
+                    <rect x="-28" y="-20" width="56" height="40" rx="10" fill="#191d23" stroke="#767d83" />
+                    <text fill="#eff3f4" font-weight="700" font-size="18" text-anchor="middle" y="6">IT</text>
+                  </g>
+                </g>
+                <g transform="translate(232 286)">
+                  <g class="part" style="--i: 5">
+                    <rect x="-28" y="-20" width="56" height="40" rx="10" fill="#191d23" stroke="#ff7637" />
+                    <text fill="#ff874b" font-weight="700" font-size="18" text-anchor="middle" y="6">PT</text>
+                  </g>
+                </g>
+                <g transform="translate(367 277)">
+                  <g class="part" style="--i: 6">
+                    <rect x="-28" y="-20" width="56" height="40" rx="10" fill="#191d23" stroke="#ff7637" />
+                    <text fill="#ff874b" font-weight="700" font-size="18" text-anchor="middle" y="6">BR</text>
+                  </g>
+                </g>
+              </svg>
+            </figure>
+          </div>
+          <div class="chapters">
+            <details name="chapter" data-chapter="1" open>
+              <summary>
+                <em>01</em><span data-text="a1">Reuse leftover sheets</span
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </summary>
+              <div class="desc">
+                <p>
+                  <span data-text="b1"
+                    >Save a sheet after a job. Reload it later and nest new parts in the space that’s still
+                    free. Previous cuts stay blocked.</span
+                  >
+                </p>
+                <a class="link" data-guide="#nesting-draft" href="help/en/index.html#nesting-draft"
+                  ><span data-text="read">Read the guide</span
+                  ><svg
+                    class="ico"
+                    aria-hidden="true"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.85"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    fill="none"
+                  >
+                    <path d="M6 18 18 6M7 6h11v11" /></svg
+                ></a>
+              </div>
+            </details>
+            <details name="chapter" data-chapter="2">
+              <summary>
+                <em>02</em><span data-text="a2">Choose your image generator</span
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </summary>
+              <div class="desc">
+                <p>
+                  <span data-text="b2"
+                    >Create a prompt for cutting or engraving, tailored to ChatGPT or Nano Banana in Gemini.
+                    Copy it into your chosen tool and bring the image back into KonturFix.</span
+                  >
+                </p>
+                <a class="link" data-guide="#prompts" href="help/en/index.html#prompts"
+                  ><span data-text="read">Read the guide</span
+                  ><svg
+                    class="ico"
+                    aria-hidden="true"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.85"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    fill="none"
+                  >
+                    <path d="M6 18 18 6M7 6h11v11" /></svg
+                ></a>
+              </div>
+            </details>
+            <details name="chapter" data-chapter="3">
+              <summary>
+                <em>03</em><span data-text="a3">See narrow cutouts sooner</span
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </summary>
+              <div class="desc">
+                <p>
+                  <span data-text="b3"
+                    >Set a minimum width for white openings. Preview the adjustments while the curves are
+                    smoothed. KonturFix checks openings and bridges again before export.</span
+                  >
+                </p>
+                <a class="link" data-guide="#white-width" href="help/en/index.html#white-width"
+                  ><span data-text="read">Read the guide</span
+                  ><svg
+                    class="ico"
+                    aria-hidden="true"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.85"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    fill="none"
+                  >
+                    <path d="M6 18 18 6M7 6h11v11" /></svg
+                ></a>
+              </div>
+            </details>
+            <details name="chapter" data-chapter="4">
+              <summary>
+                <em>04</em><span data-text="a4">Work in seven languages</span
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </summary>
+              <div class="desc">
+                <p>
+                  <span data-text="b4"
+                    >Portuguese for Portugal and Brazil joins English, German, French, Spanish and Italian.
+                    The app starts in the language you choose in setup.</span
+                  >
+                </p>
+                <a class="link" data-guide="#navigation" href="help/en/index.html#navigation"
+                  ><span data-text="read">Read the guide</span
+                  ><svg
+                    class="ico"
+                    aria-hidden="true"
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    stroke-width="1.85"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    fill="none"
+                  >
+                    <path d="M6 18 18 6M7 6h11v11" /></svg
+                ></a>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="learn">
+        <div class="wrap academy">
+          <div>
+            <p class="eyebrow">
+              <svg
+                class="ico"
+                aria-hidden="true"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path
+                  fill="currentColor"
+                  stroke-width="1"
+                  d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                /></svg
+              ><span data-text="videos">Video tutorials in English</span>
+            </p>
+            <h2><span data-text="tTitle">From image to DXF</span></h2>
+            <a
+              class="academy-art"
+              href="https://www.youtube.com/watch?v=G4spM2kAWYo"
+              data-youtube="G4spM2kAWYo"
+              ><img
+                src="assets/v4.2.0/training.webp"
+                width="1400"
+                height="676"
+                loading="lazy"
+                alt=""
+                aria-hidden="true"
+              /><span class="sr-only" data-text="t5">Check and export DXF</span></a
+            >
+            <a class="link" href="https://www.youtube.com/@kermitfrog4678"
+              ><span data-text="channel">More on YouTube</span
+              ><svg
+                class="ico"
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path d="M6 18 18 6M7 6h11v11" /></svg
+            ></a>
+            <a
+              class="link more"
+              href="https://www.youtube.com/watch?v=frJAzvalcjk"
+              data-youtube="frJAzvalcjk"
+              data-lesson="V3.8 · Nesting"
+              ><svg
+                class="ico"
+                aria-hidden="true"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path
+                  fill="currentColor"
+                  stroke-width="1"
+                  d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                /></svg
+              ><span data-text="overview">Nesting overview</span> · V3.8</a
+            >
+          </div>
+          <div class="lessons">
+            <a class="lesson" href="https://www.youtube.com/watch?v=XHFVivO_wS8" data-youtube="XHFVivO_wS8"
+              ><em>01</em><span data-text="t1">Create a cutting motif</span
+              ><b
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke-width="1"
+                    d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                  /></svg></b
+            ></a>
+            <a class="lesson" href="https://www.youtube.com/watch?v=wGCmmLDjUNg" data-youtube="wGCmmLDjUNg"
+              ><em>02</em><span data-text="t2">Set the mask and size</span
+              ><b
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke-width="1"
+                    d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                  /></svg></b
+            ></a>
+            <a class="lesson" href="https://www.youtube.com/watch?v=YOsyw83eMIQ" data-youtube="YOsyw83eMIQ"
+              ><em>03</em><span data-text="t3">Place manual bridges</span
+              ><b
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke-width="1"
+                    d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                  /></svg></b
+            ></a>
+            <a class="lesson" href="https://www.youtube.com/watch?v=2R4F84A_l4s" data-youtube="2R4F84A_l4s"
+              ><em>04</em><span data-text="t4">Edit Bézier nodes</span
+              ><b
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke-width="1"
+                    d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                  /></svg></b
+            ></a>
+            <a class="lesson" href="https://www.youtube.com/watch?v=G4spM2kAWYo" data-youtube="G4spM2kAWYo"
+              ><em>05</em><span data-text="t5">Check and export DXF</span
+              ><b
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke-width="1"
+                    d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                  /></svg></b
+            ></a>
+            <a class="lesson" href="https://www.youtube.com/watch?v=IFQF9i-CUbY" data-youtube="IFQF9i-CUbY"
+              ><em>06</em><span data-text="t6">Arrange parts on a sheet</span
+              ><b
+                ><svg
+                  class="ico"
+                  aria-hidden="true"
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="1.85"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke-width="1"
+                    d="M7.3 4.2c0-1 1.1-1.5 2-1L21 11a1.2 1.2 0 0 1 0 2L9.3 20.8c-.9.5-2 0-2-1z"
+                  /></svg></b
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section id="download" class="wrap get">
+        <div class="try">
+          <p class="eyebrow">LaserCut KonturFix · V4.2.0</p>
+          <h2><span data-text="try">One year. Every tool.</span></h2>
+          <p>
+            <span data-text="body"
+              >Use all features free for one year from first launch. Updates keep your original start date. To
+              continue after the trial, contact Oswald Steiner for a license.</span
+            >
+          </p>
+          <a href="mailto:oswald@steinernet.at" class="link"
+            >oswald@steinernet.at<svg
+              class="ico"
+              aria-hidden="true"
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M6 18 18 6M7 6h11v11" /></svg
+          ></a>
+        </div>
+        <div class="package">
+          <a
+            class="button primary"
+            href="https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/LaserCut_KonturFix_v4_2_0_multilingual_Setup.exe"
+            ><svg
+              class="ico"
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" /></svg
+            ><span data-text="download">Download for Windows</span></a
+          >
+          <span class="spec">Windows 10/11 · x64 · 63.5 MiB</span>
+          <a
+            href="https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/LaserCut_KonturFix_v4_2_0_Help_7_Languages.zip"
+            class="link"
+            ><span data-text="manual">Offline help</span> (.zip)
+            <svg
+              class="ico"
+              aria-hidden="true"
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1.85"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              fill="none"
+            >
+              <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" /></svg
+          ></a>
+          <details class="verify">
+            <summary>
+              <span data-text="verify">Verify download</span>
+              <svg
+                class="ico"
+                aria-hidden="true"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              <span data-text="warning"
+                >Oswald Steiner signed the installer with a self-signed certificate. Windows may display a
+                publisher warning. Compare your file’s SHA-256 with this value.</span
+              >
+            </p>
+            <code id="sum">846a9facbb9f44b74eac7d64f82ed78d9b65cd7fbd96657be8c4c3cfe2e93d7b</code>
+            <button class="link" id="copy">
+              <svg
+                class="ico"
+                aria-hidden="true"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <rect x="9" y="9" width="12" height="12" rx="2" />
+                <path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1" /></svg
+              ><span aria-live="polite" data-text="copy">Copy SHA-256</span>
+            </button>
+            <a
+              href="https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/SHA256SUMS.txt"
+              class="link"
+              ><span data-text="sha">Checksum file</span
+              ><svg
+                class="ico"
+                aria-hidden="true"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path d="M6 18 18 6M7 6h11v11" /></svg
+            ></a>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="bottom">
+          <a class="brand" href="#top"
+            ><img src="assets/v4.2.0/mark.svg" width="38" height="38" alt="" /><span
+              >LaserCut Kontur<b>Fix</b></span
+            ></a
+          >
+          <div class="foot-links">
+            <a class="" data-guide="" href="help/en/index.html"><span data-text="help">Help</span></a
+            ><a href="plugin.html"><span data-text="cut">Cutting plugin</span></a
+            ><a href="engraving-plugin.html"><span data-text="engrave">Engraving plugin</span></a
+            ><a href="mailto:oswald@steinernet.at"><span data-text="contact">Contact</span></a
+            ><a href="https://github.com/Stoni66/LaserCut_KonturFix"
+              >GitHub<svg
+                class="ico"
+                aria-hidden="true"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="1.85"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+              >
+                <path d="M6 18 18 6M7 6h11v11" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="fine">
+          <span>© Oswald Steiner</span
+          ><span data-text="nc"
+            >NC output is for DMG LASERTEC with Siemens control. The XY preview shows geometry only. Check the
+            sheet, origin and program before cutting.</span
+          >
+        </div>
+      </div>
+    </footer>
+    <dialog id="video" aria-labelledby="playing">
+      <div class="bar">
+        <b id="playing">LaserCut KonturFix</b
+        ><button id="close" type="button" data-label="exit" aria-label="Close">
+          <svg
+            class="ico"
+            aria-hidden="true"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="1.85"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+            fill="none"
+          >
+            <path d="M5 5l14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </div>
+      <div id="player"></div>
+      <a id="direct" href="https://www.youtube.com/@kermitfrog4678" class="link"
+        >YouTube<svg
+          class="ico"
+          aria-hidden="true"
+          width="15"
+          height="15"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="1.85"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          fill="none"
+        >
+          <path d="M6 18 18 6M7 6h11v11" /></svg
+      ></a>
+    </dialog>
+  </body>
 </html>

@@ -1,46 +1,39 @@
-# LaserCut KonturFix V3.8.0
+# LaserCut KonturFix V4.2.0
 
-**From artwork to cutting contours, integrated nesting and NC.** A Windows application for preparing laser-cutting and engraving designs.
+[![LaserCut KonturFix · From a Bézier drawing to a laser-cut wolf](assets/v4.2.0/overview.webp)](https://stoni66.github.io/LaserCut_KonturFix/)
 
-**[Download V3.8.0 for Windows](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v3.8.0/LaserCut_KonturFix_v3_8_0_multilingual_Setup.exe)** · **[Watch the new video](https://youtu.be/frJAzvalcjk)** · [Release notes](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v3.8.0)
+**[Download for Windows](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/LaserCut_KonturFix_v4_2_0_multilingual_Setup.exe)** · [Explore the interactive site](https://stoni66.github.io/LaserCut_KonturFix/) · [Release notes](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/tag/v4.2.0) · [Deutsch](README_de.md)
 
-[![LaserCut KonturFix V3.8.0 – integrated nesting](assets/v3.8.0/promo.png)](https://youtu.be/frJAzvalcjk)
+Prepare laser-cutting and engraving designs on Windows 10 or 11 (64-bit). **Use every feature free for one year from the first launch.** Existing licenses and trial start dates are preserved when you update.
 
-## New: arrange your parts, then create NC
+## What’s new in 4.2.0
 
-Bring multiple DXF designs onto one rectangular sheet. Set quantities, spacing and rotation rules. Larger designs are placed first; smaller parts fill the remaining space. Move and rotate copies, check the arrangement and export DXF or send the complete sheet directly to NC generation.
+- **Reuse leftover sheets.** Save a sheet after cutting, then load it for your next job. Nesting keeps previously cut areas blocked. You can archive or delete sheets and import older NestCheck sheets.
+- **Choose an image generator.** Prepare a cutting or engraving prompt for ChatGPT or Nano Banana in Gemini, then copy it into your chosen tool.
+- **Preview narrow openings sooner.** See the corrected white cutouts while smoothing finishes. KonturFix checks the openings and bridges again before export.
+- **Work in seven languages.** The installer, interface and offline help include English, Deutsch, Français, Español, Italiano, Português (Portugal) and Português (Brasil). The app starts in your selected installation language.
 
-The transfer preserves the original sheet size, without adding another stock allowance. Outer contours are red; holes are green.
+## Follow the workflow
 
-## The complete workflow
+| Step | In KonturFix | Video |
+| --- | --- | --- |
+| 01 | [Prepare a design](https://stoni66.github.io/LaserCut_KonturFix/help/en/index.html#prompts) | [Image & project](https://youtu.be/XHFVivO_wS8) |
+| 02 | [Set size and cutting contours](https://stoni66.github.io/LaserCut_KonturFix/help/en/index.html#mask) | [Mask & size](https://youtu.be/wGCmmLDjUNg) |
+| 03 | [Connect islands](https://stoni66.github.io/LaserCut_KonturFix/help/en/index.html#bridges) | [Manual bridges](https://youtu.be/YOsyw83eMIQ) |
+| 04 | [Smooth paths and edit nodes](https://stoni66.github.io/LaserCut_KonturFix/help/en/index.html#smoothing) | [Bézier curves](https://youtu.be/2R4F84A_l4s) |
+| 05 | [Check the result and export SVG or DXF](https://stoni66.github.io/LaserCut_KonturFix/help/en/index.html#export) | [Check & export](https://youtu.be/G4spM2kAWYo) |
+| 06 | [Arrange parts on a sheet](https://stoni66.github.io/LaserCut_KonturFix/help/en/index.html#nesting-draft) | [Nesting](https://youtu.be/IFQF9i-CUbY) |
 
-1. Load artwork or prepare a prompt for a cutting or engraving motif.
-2. Create the mask, choose dimensions and connect islands with bridges.
-3. Smooth paths with Bézier curves and an adjustable contour tolerance.
-4. Check the result and export SVG or DXF.
-5. Nest designs on a sheet with part and edge clearance checks.
-6. Select the work origin and postprocessor options, preview the sequence and save NC output.
+Transfer the sheet at its original size to the **DMG LASERTEC / Siemens** postprocessor. Only new cutting paths are included. The XY preview shows geometric motion. Verify the actual sheet, work origin, settings and NC program before cutting. Projects with remnant sheets require V4.2.0 or later.
 
-The current NC postprocessor targets **DMG LASERTEC / Siemens**. DXF rotation, five work origins, lead-in/lead-out settings, short rapid moves and a compensated-centerline preview are included.
+## Installation and help
 
-## Five languages
+1. Close any running version of KonturFix. Download the [multilingual installer](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/LaserCut_KonturFix_v4_2_0_multilingual_Setup.exe) and compare its SHA-256 with the [published checksums](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/SHA256SUMS.txt). The installer is signed with Oswald Steiner’s self-signed certificate. Windows may show a publisher warning.
+2. Run the installer and choose your language. No separate Python installation is needed.
+3. Open [online help](https://stoni66.github.io/LaserCut_KonturFix/help/en/index.html) or use the help inside the application. For the [standalone offline manual](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/LaserCut_KonturFix_v4_2_0_Help_7_Languages.zip), extract the whole ZIP and open `index.html`.
 
-English, German, French, Spanish and Italian are available in the installer, application interface and offline help. The application opens at the main menu in the language selected during installation, even if a different language was previously saved. Later changes in Help & Settings are retained until the next installation.
+For a license after the trial or for feedback, [contact Oswald Steiner](mailto:oswald@steinernet.at).
 
-[Deutsch](README_de.md) · [English](README_en.md) · [Product website](https://stoni66.github.io/LaserCut_KonturFix/)
+[Video channel](https://www.youtube.com/@kermitfrog4678) · [All releases](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases) · [Checksums](https://github.com/Stoni66/LaserCut_KonturFix-Releases/releases/download/v4.2.0/SHA256SUMS.txt)
 
-## Free one-year license
-
-Anyone can request a free one-year license to try every feature without restrictions and receive the latest version.
-
-**[Request a license: oswald@steinernet.at](mailto:oswald@steinernet.at)**
-
-## Installation and current limits
-
-Windows 10/11, 64-bit. Python is bundled. Download the `.exe` release asset; GitHub's automatic “Source code” archives are not installers. Checksums and installation notes are supplied with the release. The installer is unsigned.
-
-Nesting and NC sessions are not saved in `.lkfproj` files in this version; save DXF and NC output separately. The geometric XY preview is not a complete machine simulation. Check machine-specific parameters and the generated NC program before production.
-
-This repository contains public product information and help. It does not distribute the application's source code or private license tools.
-
-Developed by **Oswald Steiner**.
+This repository contains the product website and public help. The application source code is private.
