@@ -1533,3 +1533,84 @@ figcaption > span {
     width: 73%;
   }
 }
+
+/* Hands-on nesting workshop */
+#workshop {
+  border-top: 1px solid var(--border);
+  background: radial-gradient(ellipse at 82% 55%, #ff692e0e, transparent 53%);
+}
+.workshop-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.14fr;
+  gap: clamp(36px, 5vw, 88px);
+  align-items: center;
+  padding-block: clamp(56px, 6.3vw, 100px);
+}
+.workshop-intro { min-width: 0; }
+.workshop-intro .eyebrow {
+  font: 600 12px/1.5 var(--mono);
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+.workshop-intro .eyebrow::before {
+  content: "";
+  width: 30px;
+  height: 2px;
+  background: var(--orange);
+}
+#workshop-title { overflow-wrap: anywhere; }
+#workshop-title strong { display: block; }
+.workshop-info {
+  max-width: 51ch;
+  margin: 20px 0 26px;
+  line-height: 1.65;
+  color: var(--text);
+  font-size: clamp(16px, 1.13vw, 18px);
+}
+.workshop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.workshop-actions small, .workshop-film-bar small {
+  color: var(--text);
+  font: 500 12px var(--mono);
+}
+.workshop-film {
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid #373a40;
+  background: #14161b;
+  box-shadow: 0 18px 54px #0004;
+}
+.workshop-film img { width: 100%; height: auto; }
+.workshop-film-bar {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 20px;
+  font-weight: 750;
+  border-top: 1px solid #ffffff14;
+}
+.workshop-film-bar svg { color: var(--orange); }
+.workshop-film-bar small { margin-left: auto; }
+.workshop-film:hover, .workshop-film:focus-visible { border-color: var(--orange); }
+.workshop-film:hover svg { color: #ff955f; }
+@media (min-width: 921px) and (max-width: 1200px) {
+  nav { gap: 1.45vw; font-size: 13px; }
+  .row { gap: 14px; }
+  .workshop-actions .button { padding-inline: 13px; }
+}
+@media (max-width: 920px) {
+  .workshop-layout { grid-template-columns: 1fr; max-width: 670px; gap: 30px; }
+  .workshop-info { max-width: 65ch; }
+}
+@media (max-width: 540px) {
+  .workshop-actions .button { width: 100%; min-height: 48px; }
+  .workshop-film-bar { padding: 12px 15px; font-size: 15px; }
+  .workshop-intro .eyebrow { font-size: 11px; gap: 7px; }
+  .workshop-intro .eyebrow::before { width: 20px; }
+  #workshop-title { font-size: clamp(28px, 8.6vw, 38px); }
+}

@@ -13,6 +13,12 @@ Bereite Schnittmotive und Gravuren unter Windows 10 oder 11 (64 Bit) vor. **Ab d
 - **Enge Ausschnitte früher sehen.** Die Vorschau zeigt angepasste weiße Ausschnitte schon während der Glättung. Vor dem Export prüft KonturFix die Ausschnitte und Stege erneut.
 - **Sieben Sprachen nutzen.** Installer, Oberfläche und Hilfe unterstützen Deutsch, Englisch, Französisch, Spanisch, Italienisch sowie Portugiesisch für Portugal und Brasilien. Die Software startet in der Sprache, die du bei der Installation auswählst.
 
+## Kostenloser Nesting-Workshop (Englisch)
+
+Platziere 24 Teile in zwei Aufträgen auf einer Platte mit 600 × 400 mm. Probiere den interaktiven Plattenvergleich aus oder verwende die Originaldateien aus dem Video.
+
+**[Zum Workshop](https://stoni66.github.io/LaserCut_KonturFix/workshop/)** · [Übungspaket (ZIP)](https://stoni66.github.io/LaserCut_KonturFix/workshop/KonturFix_Nesting_Practice.zip) · [Video (60 s)](https://www.youtube.com/watch?v=Dm-VsnTpPfc)
+
 ## Schritt für Schritt
 
 | Schritt | Anleitung | Video auf Englisch |

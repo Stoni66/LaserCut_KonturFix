@@ -13,6 +13,12 @@ Prepare laser-cutting and engraving designs on Windows 10 or 11 (64-bit). **Use 
 - **Preview narrow openings sooner.** See the corrected white cutouts while smoothing finishes. KonturFix checks the openings and bridges again before export.
 - **Work in seven languages.** The installer, interface and offline help include English, Deutsch, Français, Español, Italiano, Português (Portugal) and Português (Brasil). The app starts in your selected installation language.
 
+## Free nesting workshop
+
+Nest 24 parts across two jobs on a 600 × 400 mm sheet. Explore the interactive layout or follow along with the same files used in the video.
+
+**[Start the workshop](https://stoni66.github.io/LaserCut_KonturFix/workshop/)** · [Practice files (ZIP)](https://stoni66.github.io/LaserCut_KonturFix/workshop/KonturFix_Nesting_Practice.zip) · [Watch the 60-second demo](https://www.youtube.com/watch?v=Dm-VsnTpPfc)
+
 ## Follow the workflow
 
 | Step | In KonturFix | Video |
